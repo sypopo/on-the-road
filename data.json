@@ -1,9 +1,9 @@
 {
   "year": 2026,
-  "ride_km": 12476.97,
-  "moving_time_seconds": 1423529,
-  "elevation_gain_meters": 92608.0,
-  "ride_days": 218,
+  "ride_km": 12529.53,
+  "moving_time_seconds": 1428779,
+  "elevation_gain_meters": 92973.0,
+  "ride_days": 219,
   "monthly_ride_days": [
     19,
     23,
@@ -16,9 +16,9 @@
     18,
     10,
     20,
-    0
+    1
   ],
-  "activity_count": 232,
+  "activity_count": 233,
   "monthly": [
     {
       "month": "2026-01",
@@ -99,31 +99,31 @@
     },
     {
       "month": "2026-12",
-      "ride_km": 0.0,
-      "elevation_gain_m": 0.0,
-      "ride_days": 0,
-      "moving_time_seconds": 0
+      "ride_km": 52.56,
+      "elevation_gain_m": 365.0,
+      "ride_days": 1,
+      "moving_time_seconds": 5250
     }
   ],
   "latest_ride": {
-    "id": "i216519026",
-    "name": "Night 骑行",
+    "id": "i216785132",
+    "name": "Lunch 骑行",
     "type": "Ride",
-    "date": "2026-11-30",
-    "datetime": "2026-11-30T21:59:38",
-    "distance_km": 10.86,
-    "moving_time_seconds": 1529,
-    "elevation_gain_m": 39.0,
-    "avg_speed_kmh": 25.46,
-    "max_speed_kmh": 33.16,
-    "avg_power_w": null,
-    "np_w": null,
+    "date": "2026-12-01",
+    "datetime": "2026-12-01T12:37:59",
+    "distance_km": 52.56,
+    "moving_time_seconds": 5250,
+    "elevation_gain_m": 365.0,
+    "avg_speed_kmh": 35.95,
+    "max_speed_kmh": 51.27,
+    "avg_power_w": 231,
+    "np_w": 257,
     "max_power_w": null,
-    "avg_hr": 121,
-    "max_hr": 148,
-    "avg_pace_min_per_km": 2.35,
-    "avg_pace": "2'21\"/km",
-    "avg_cadence": 141.5,
+    "avg_hr": 140,
+    "max_hr": 162,
+    "avg_pace_min_per_km": 1.66,
+    "avg_pace": "1'40\"/km",
+    "avg_cadence": 181.0,
     "max_cadence": null
   },
   "longest_ride": {
@@ -206,5 +206,5 @@
     "avg_cadence": 184.6,
     "max_cadence": null
   },
-  "updated_at": "2026-12-01 06:05:20"
+  "updated_at": "2026-12-01 06:12:46"
 }

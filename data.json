@@ -1,9 +1,9 @@
 {
   "year": 2026,
-  "ride_km": 12638.36,
-  "moving_time_seconds": 1440042,
-  "elevation_gain_meters": 93514.0,
-  "ride_days": 223,
+  "ride_km": 12690.33,
+  "moving_time_seconds": 1446034,
+  "elevation_gain_meters": 94188.0,
+  "ride_days": 224,
   "monthly_ride_days": [
     19,
     23,
@@ -16,9 +16,9 @@
     18,
     10,
     20,
-    5
+    6
   ],
-  "activity_count": 237,
+  "activity_count": 238,
   "monthly": [
     {
       "month": "2026-01",
@@ -99,31 +99,31 @@
     },
     {
       "month": "2026-12",
-      "ride_km": 161.39,
-      "elevation_gain_m": 906.0,
-      "ride_days": 5,
-      "moving_time_seconds": 16513
+      "ride_km": 213.36,
+      "elevation_gain_m": 1580.0,
+      "ride_days": 6,
+      "moving_time_seconds": 22505
     }
   ],
   "latest_ride": {
-    "id": "i218454445",
+    "id": "i218886287",
     "name": "Lunch 骑行",
     "type": "Ride",
-    "date": "2026-12-05",
-    "datetime": "2026-12-05T11:30:40",
-    "distance_km": 23.26,
-    "moving_time_seconds": 2049,
-    "elevation_gain_m": 197.0,
-    "avg_speed_kmh": 40.59,
-    "max_speed_kmh": 63.54,
-    "avg_power_w": 286,
-    "np_w": 336,
+    "date": "2026-12-06",
+    "datetime": "2026-12-06T12:08:03",
+    "distance_km": 51.96,
+    "moving_time_seconds": 5992,
+    "elevation_gain_m": 674.0,
+    "avg_speed_kmh": 31.15,
+    "max_speed_kmh": 60.54,
+    "avg_power_w": 214,
+    "np_w": 252,
     "max_power_w": null,
-    "avg_hr": 150,
-    "max_hr": 178,
-    "avg_pace_min_per_km": 1.47,
-    "avg_pace": "1'28\"/km",
-    "avg_cadence": 197.3,
+    "avg_hr": 132,
+    "max_hr": 169,
+    "avg_pace_min_per_km": 1.92,
+    "avg_pace": "1'55\"/km",
+    "avg_cadence": 163.5,
     "max_cadence": null
   },
   "longest_ride": {
@@ -206,5 +206,5 @@
     "avg_cadence": 184.6,
     "max_cadence": null
   },
-  "updated_at": "2026-12-06 05:05:17"
+  "updated_at": "2026-12-06 06:05:16"
 }

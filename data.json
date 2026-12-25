@@ -1,9 +1,9 @@
 {
   "year": 2026,
-  "ride_km": 13211.98,
-  "moving_time_seconds": 1497116,
+  "ride_km": 13232.83,
+  "moving_time_seconds": 1498922,
   "elevation_gain_meters": 96183.0,
-  "ride_days": 237,
+  "ride_days": 238,
   "monthly_ride_days": [
     19,
     23,
@@ -16,9 +16,9 @@
     18,
     10,
     20,
-    19
+    20
   ],
-  "activity_count": 251,
+  "activity_count": 252,
   "monthly": [
     {
       "month": "2026-01",
@@ -99,31 +99,31 @@
     },
     {
       "month": "2026-12",
-      "ride_km": 735.01,
+      "ride_km": 755.85,
       "elevation_gain_m": 3575.0,
-      "ride_days": 19,
-      "moving_time_seconds": 73587
+      "ride_days": 20,
+      "moving_time_seconds": 75393
     }
   ],
   "latest_ride": {
-    "id": "i226679573",
+    "id": "i227521498",
     "name": "Lunch 虚拟骑行",
     "type": "VirtualRide",
-    "date": "2026-12-23",
-    "datetime": "2026-12-23T12:24:56",
-    "distance_km": 43.84,
-    "moving_time_seconds": 3643,
+    "date": "2026-12-25",
+    "datetime": "2026-12-25T12:39:39",
+    "distance_km": 20.84,
+    "moving_time_seconds": 1806,
     "elevation_gain_m": 0.0,
-    "avg_speed_kmh": 43.28,
-    "max_speed_kmh": 53.4,
-    "avg_power_w": 202,
-    "np_w": 204,
+    "avg_speed_kmh": 41.45,
+    "max_speed_kmh": 48.99,
+    "avg_power_w": 206,
+    "np_w": 207,
     "max_power_w": null,
-    "avg_hr": 131,
-    "max_hr": 165,
-    "avg_pace_min_per_km": 1.38,
-    "avg_pace": "1'23\"/km",
-    "avg_cadence": 192.2,
+    "avg_hr": 135,
+    "max_hr": 146,
+    "avg_pace_min_per_km": 1.44,
+    "avg_pace": "1'27\"/km",
+    "avg_cadence": 201.4,
     "max_cadence": null
   },
   "longest_ride": {
@@ -206,5 +206,5 @@
     "avg_cadence": 184.6,
     "max_cadence": null
   },
-  "updated_at": "2026-12-25 05:05:22"
+  "updated_at": "2026-12-25 06:05:29"
 }

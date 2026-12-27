@@ -147,9 +147,9 @@
     "avg_cadence": 161.3,
     "max_cadence": null
   },
-  "run_km": 713.57,
-  "run_moving_time_seconds": 213365,
-  "run_days": 63,
+  "run_km": 734.8,
+  "run_moving_time_seconds": 219197,
+  "run_days": 64,
   "monthly_run_days": [
     5,
     7,
@@ -162,27 +162,27 @@
     3,
     14,
     3,
-    8
+    9
   ],
   "latest_run": {
-    "id": "i227107699",
-    "name": "Lunch 跑步",
+    "id": "i228250198",
+    "name": "Morning 跑步",
     "type": "Run",
-    "date": "2026-12-24",
-    "datetime": "2026-12-24T12:53:46",
-    "distance_km": 5.35,
-    "moving_time_seconds": 1781,
-    "elevation_gain_m": 54.2,
-    "avg_speed_kmh": 10.8,
-    "max_speed_kmh": 12.37,
+    "date": "2026-12-27",
+    "datetime": "2026-12-27T09:07:18",
+    "distance_km": 21.24,
+    "moving_time_seconds": 5832,
+    "elevation_gain_m": 120.6,
+    "avg_speed_kmh": 12.81,
+    "max_speed_kmh": 18.0,
     "avg_power_w": null,
     "np_w": null,
     "max_power_w": null,
-    "avg_hr": 137,
-    "max_hr": 150,
-    "avg_pace_min_per_km": 5.55,
-    "avg_pace": "5'33\"/km",
-    "avg_cadence": 185.3,
+    "avg_hr": 158,
+    "max_hr": 173,
+    "avg_pace_min_per_km": 4.58,
+    "avg_pace": "4'35\"/km",
+    "avg_cadence": 187.0,
     "max_cadence": null
   },
   "longest_run": {
@@ -206,5 +206,5 @@
     "avg_cadence": 184.6,
     "max_cadence": null
   },
-  "updated_at": "2026-12-27 02:05:22"
+  "updated_at": "2026-12-27 03:05:25"
 }

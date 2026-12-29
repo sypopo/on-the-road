@@ -1,8 +1,8 @@
 {
   "year": 2026,
-  "ride_km": 13300.33,
-  "moving_time_seconds": 1507550,
-  "elevation_gain_meters": 96189.2,
+  "ride_km": 13311.26,
+  "moving_time_seconds": 1508829,
+  "elevation_gain_meters": 96240.8,
   "ride_days": 240,
   "monthly_ride_days": [
     19,
@@ -18,7 +18,7 @@
     20,
     22
   ],
-  "activity_count": 257,
+  "activity_count": 258,
   "monthly": [
     {
       "month": "2026-01",
@@ -99,31 +99,31 @@
     },
     {
       "month": "2026-12",
-      "ride_km": 823.36,
-      "elevation_gain_m": 3581.2,
+      "ride_km": 834.29,
+      "elevation_gain_m": 3632.8,
       "ride_days": 22,
-      "moving_time_seconds": 84021
+      "moving_time_seconds": 85300
     }
   ],
   "latest_ride": {
-    "id": "i229318406",
-    "name": "MyWhoosh - Hudayriyat Outer Loop",
+    "id": "i229337379",
+    "name": "MyWhoosh - Anaerobic Intensive 25sec",
     "type": "VirtualRide",
     "date": "2026-12-29",
-    "datetime": "2026-12-29T18:35:32",
-    "distance_km": 14.61,
-    "moving_time_seconds": 1575,
-    "elevation_gain_m": 5.0,
-    "avg_speed_kmh": 33.36,
-    "max_speed_kmh": 45.86,
-    "avg_power_w": 201,
-    "np_w": 223,
+    "datetime": "2026-12-29T19:15:33",
+    "distance_km": 10.94,
+    "moving_time_seconds": 1279,
+    "elevation_gain_m": 51.6,
+    "avg_speed_kmh": 30.75,
+    "max_speed_kmh": 54.5,
+    "avg_power_w": 196,
+    "np_w": 225,
     "max_power_w": null,
-    "avg_hr": 120,
-    "max_hr": 165,
-    "avg_pace_min_per_km": 1.8,
-    "avg_pace": "1'48\"/km",
-    "avg_cadence": 179.8,
+    "avg_hr": 104,
+    "max_hr": 104,
+    "avg_pace_min_per_km": 1.95,
+    "avg_pace": "1'57\"/km",
+    "avg_cadence": 165.6,
     "max_cadence": null
   },
   "longest_ride": {
@@ -206,5 +206,5 @@
     "avg_cadence": 184.6,
     "max_cadence": null
   },
-  "updated_at": "2026-12-29 11:05:24"
+  "updated_at": "2026-12-29 12:05:24"
 }

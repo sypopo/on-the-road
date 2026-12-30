@@ -1,9 +1,9 @@
 {
   "year": 2026,
-  "ride_km": 13311.26,
-  "moving_time_seconds": 1508829,
+  "ride_km": 13346.49,
+  "moving_time_seconds": 1512558,
   "elevation_gain_meters": 96240.8,
-  "ride_days": 240,
+  "ride_days": 241,
   "monthly_ride_days": [
     19,
     23,
@@ -16,9 +16,9 @@
     18,
     10,
     20,
-    22
+    23
   ],
-  "activity_count": 258,
+  "activity_count": 259,
   "monthly": [
     {
       "month": "2026-01",
@@ -99,31 +99,31 @@
     },
     {
       "month": "2026-12",
-      "ride_km": 834.29,
+      "ride_km": 869.52,
       "elevation_gain_m": 3632.8,
-      "ride_days": 22,
-      "moving_time_seconds": 85300
+      "ride_days": 23,
+      "moving_time_seconds": 89029
     }
   ],
   "latest_ride": {
-    "id": "i229337379",
-    "name": "MyWhoosh - Anaerobic Intensive 25sec",
+    "id": "i229722747",
+    "name": "Lunch 虚拟骑行",
     "type": "VirtualRide",
-    "date": "2026-12-29",
-    "datetime": "2026-12-29T19:15:33",
-    "distance_km": 10.94,
-    "moving_time_seconds": 1279,
-    "elevation_gain_m": 51.6,
-    "avg_speed_kmh": 30.75,
-    "max_speed_kmh": 54.5,
-    "avg_power_w": 196,
-    "np_w": 225,
+    "date": "2026-12-30",
+    "datetime": "2026-12-30T12:45:32",
+    "distance_km": 35.23,
+    "moving_time_seconds": 3729,
+    "elevation_gain_m": 0.0,
+    "avg_speed_kmh": 34.0,
+    "max_speed_kmh": 45.54,
+    "avg_power_w": 198,
+    "np_w": 226,
     "max_power_w": null,
-    "avg_hr": 104,
-    "max_hr": 104,
-    "avg_pace_min_per_km": 1.95,
-    "avg_pace": "1'57\"/km",
-    "avg_cadence": 165.6,
+    "avg_hr": 134,
+    "max_hr": 162,
+    "avg_pace_min_per_km": 1.76,
+    "avg_pace": "1'46\"/km",
+    "avg_cadence": 187.2,
     "max_cadence": null
   },
   "longest_ride": {
@@ -206,5 +206,5 @@
     "avg_cadence": 184.6,
     "max_cadence": null
   },
-  "updated_at": "2026-12-30 05:05:24"
+  "updated_at": "2026-12-30 06:05:20"
 }

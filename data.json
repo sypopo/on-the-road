@@ -1,11 +1,11 @@
 {
   "year": 2027,
-  "ride_km": 0,
-  "moving_time_seconds": 0,
-  "elevation_gain_meters": 0,
-  "ride_days": 0,
+  "ride_km": 102.47,
+  "moving_time_seconds": 10820,
+  "elevation_gain_meters": 0.0,
+  "ride_days": 1,
   "monthly_ride_days": [
-    0,
+    1,
     0,
     0,
     0,
@@ -18,14 +18,14 @@
     0,
     0
   ],
-  "activity_count": 0,
+  "activity_count": 1,
   "monthly": [
     {
       "month": "2027-01",
-      "ride_km": 0.0,
+      "ride_km": 102.47,
       "elevation_gain_m": 0.0,
-      "ride_days": 0,
-      "moving_time_seconds": 0
+      "ride_days": 1,
+      "moving_time_seconds": 10820
     },
     {
       "month": "2027-02",
@@ -105,8 +105,48 @@
       "moving_time_seconds": 0
     }
   ],
-  "latest_ride": null,
-  "longest_ride": null,
+  "latest_ride": {
+    "id": "i230669504",
+    "name": "Morning 虚拟骑行",
+    "type": "VirtualRide",
+    "date": "2027-01-01",
+    "datetime": "2027-01-01T10:21:46",
+    "distance_km": 102.47,
+    "moving_time_seconds": 10820,
+    "elevation_gain_m": 0.0,
+    "avg_speed_kmh": 34.09,
+    "max_speed_kmh": 48.22,
+    "avg_power_w": 196,
+    "np_w": 201,
+    "max_power_w": null,
+    "avg_hr": 134,
+    "max_hr": 160,
+    "avg_pace_min_per_km": 1.76,
+    "avg_pace": "1'46\"/km",
+    "avg_cadence": 185.7,
+    "max_cadence": null
+  },
+  "longest_ride": {
+    "id": "i230669504",
+    "name": "Morning 虚拟骑行",
+    "type": "VirtualRide",
+    "date": "2027-01-01",
+    "datetime": "2027-01-01T10:21:46",
+    "distance_km": 102.47,
+    "moving_time_seconds": 10820,
+    "elevation_gain_m": 0.0,
+    "avg_speed_kmh": 34.09,
+    "max_speed_kmh": 48.22,
+    "avg_power_w": 196,
+    "np_w": 201,
+    "max_power_w": null,
+    "avg_hr": 134,
+    "max_hr": 160,
+    "avg_pace_min_per_km": 1.76,
+    "avg_pace": "1'46\"/km",
+    "avg_cadence": 185.7,
+    "max_cadence": null
+  },
   "run_km": 0,
   "run_moving_time_seconds": 0,
   "run_days": 0,
@@ -126,5 +166,5 @@
   ],
   "latest_run": null,
   "longest_run": null,
-  "updated_at": "2027-01-01 05:05:17"
+  "updated_at": "2027-01-01 06:05:18"
 }

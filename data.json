@@ -1,8 +1,8 @@
 {
   "year": 2027,
-  "ride_km": 210.88,
-  "moving_time_seconds": 22990,
-  "elevation_gain_meters": 2397.0,
+  "ride_km": 210.24,
+  "moving_time_seconds": 22863,
+  "elevation_gain_meters": 896.0,
   "ride_days": 2,
   "monthly_ride_days": [
     2,
@@ -22,10 +22,10 @@
   "monthly": [
     {
       "month": "2027-01",
-      "ride_km": 210.88,
-      "elevation_gain_m": 2397.0,
+      "ride_km": 210.24,
+      "elevation_gain_m": 896.0,
       "ride_days": 2,
-      "moving_time_seconds": 22990
+      "moving_time_seconds": 22863
     },
     {
       "month": "2027-02",
@@ -106,45 +106,45 @@
     }
   ],
   "latest_ride": {
-    "id": "i231211005",
+    "id": "i231312335",
     "name": "Lunch 骑行",
     "type": "Ride",
     "date": "2027-01-02",
-    "datetime": "2027-01-02T12:42:27",
-    "distance_km": 108.41,
-    "moving_time_seconds": 12170,
-    "elevation_gain_m": 2397.0,
-    "avg_speed_kmh": 31.77,
-    "max_speed_kmh": 62.03,
-    "avg_power_w": 218,
+    "datetime": "2027-01-02T12:42:41",
+    "distance_km": 107.77,
+    "moving_time_seconds": 12043,
+    "elevation_gain_m": 896.0,
+    "avg_speed_kmh": 32.0,
+    "max_speed_kmh": 61.69,
+    "avg_power_w": 219,
     "np_w": 239,
     "max_power_w": null,
     "avg_hr": 138,
     "max_hr": 167,
-    "avg_pace_min_per_km": 1.87,
+    "avg_pace_min_per_km": 1.86,
     "avg_pace": "1'52\"/km",
-    "avg_cadence": 180.8,
+    "avg_cadence": 181.7,
     "max_cadence": null
   },
   "longest_ride": {
-    "id": "i231211005",
+    "id": "i231312335",
     "name": "Lunch 骑行",
     "type": "Ride",
     "date": "2027-01-02",
-    "datetime": "2027-01-02T12:42:27",
-    "distance_km": 108.41,
-    "moving_time_seconds": 12170,
-    "elevation_gain_m": 2397.0,
-    "avg_speed_kmh": 31.77,
-    "max_speed_kmh": 62.03,
-    "avg_power_w": 218,
+    "datetime": "2027-01-02T12:42:41",
+    "distance_km": 107.77,
+    "moving_time_seconds": 12043,
+    "elevation_gain_m": 896.0,
+    "avg_speed_kmh": 32.0,
+    "max_speed_kmh": 61.69,
+    "avg_power_w": 219,
     "np_w": 239,
     "max_power_w": null,
     "avg_hr": 138,
     "max_hr": 167,
-    "avg_pace_min_per_km": 1.87,
+    "avg_pace_min_per_km": 1.86,
     "avg_pace": "1'52\"/km",
-    "avg_cadence": 180.8,
+    "avg_cadence": 181.7,
     "max_cadence": null
   },
   "run_km": 10.06,
@@ -206,5 +206,5 @@
     "avg_cadence": 181.1,
     "max_cadence": null
   },
-  "updated_at": "2027-01-02 11:05:18"
+  "updated_at": "2027-01-02 12:05:41"
 }
